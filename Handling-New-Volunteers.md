@@ -8,6 +8,8 @@ This is <Your Name> from Saayam For All.
 
 Thanks for your interest in volunteering for Saayam For All ([Saayam.org](http://saayam.org/))
 
+We offer volunteering and interning positions with no pay and benefits. Letters and certificates will also be provided.
+
 Please go through our materials:
 Our YouTube video: https://www.youtube.com/watch?v=9CBLVoSSuwM
 Our deck: https://docs.google.com/presentation/d/19Uju43jUDaeaPip7yW1x3tXl_Tkw1jVFP6LL-55psZU/edit#slide=id.p1
