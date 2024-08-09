@@ -1,6 +1,6 @@
 This page summarizes on how we handle new volunteers to our Saayam Community.
 
-### First contact from a volunteer
+## First contact with a volunteer:
 When a new person approaches us by showing interest about our Saayam Community, we need to respond back with the following information:
 
 "
@@ -22,7 +22,7 @@ When a new person approaches us by showing interest about our Saayam Community, 
 **You can connect with Rao Bhethanabotla (Founder/President/CEO/CTO) on Linkedin: https://www.linkedin.com/in/raobhethanabotla**
 "
 
-### Once a user shares their WhatsApp phone number and Github Id
+## Once a user shares their WhatsApp phone number and Github Id:
 
 First we will add them to our Saayam Community. Only Saayam For All admins (Rao, Rajeshwary etc) can add them into our WhatsApp groups. 
 
@@ -40,7 +40,7 @@ We add this volunteer to following groups: Saayam (a temporary group until we ha
 
 "
 
-### Timesheet Management
+## Timesheet Management
 All volunteers and interns with offer letters need to file timesheets once a week for the past week. Typically they need to file by the end of Mon. If a volunteer plans to work for 21 hours per week, the sum of the hours the clocked in the last week should match to the 21 hours. To enter this timesheet from the "TS" link from the top menu bar, you need a Saayam ID and password.
 
 * Registering with Saayam For All - Users need to go to https://saayamforall.org/ site and fill a form whose link is right below our company logo on this page. When they submit this form, we get an entry in our Saayam Contacts Google Sheet. You need to assign a unique ID and tell this id to this volunteer.
