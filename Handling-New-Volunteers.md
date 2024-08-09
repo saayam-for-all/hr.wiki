@@ -4,22 +4,22 @@ This page summarizes on how we handle new volunteers to our Saayam Community.
 When a new person approaches us by showing interest about our Saayam Community, we need to respond back with the following information:
 
 "
-This is <Your Name> from Saayam For All.
+**This is <Your Name> from Saayam For All.**
 
-Thanks for your interest in volunteering for Saayam For All ([Saayam.org](http://saayam.org/))
+**Thanks for your interest in volunteering for Saayam For All ([Saayam.org](http://saayam.org/))**
 
-We offer volunteering and interning positions with no pay and benefits. Letters and certificates will also be provided.
+**We offer volunteering and interning positions with no pay and benefits. Letters and certificates will also be provided.**
 
-Please go through our materials:
-Our YouTube video: https://www.youtube.com/watch?v=9CBLVoSSuwM
-Our deck: https://docs.google.com/presentation/d/19Uju43jUDaeaPip7yW1x3tXl_Tkw1jVFP6LL-55psZU/edit#slide=id.p1
+**Please go through our materials:**
+**Our YouTube video: https://www.youtube.com/watch?v=9CBLVoSSuwM**
+**Our deck: https://docs.google.com/presentation/d/19Uju43jUDaeaPip7yW1x3tXl_Tkw1jVFP6LL-55psZU/edit#slide=id.p1**
 
- Please share your github id and phone number with WhatsApp. We use WhatsApp for our communication.
+ **Please share your github id and phone number with WhatsApp. We use WhatsApp for our communication.**
 
-Please go through our docs here - https://github.com/saayam-for-all/docs/wiki
-New volunteer on boarding doc - https://github.com/saayam-for-all/docs/wiki/New-Volunteer-Onboarding
+**Please go through our docs here - https://github.com/saayam-for-all/docs/wiki**
+**New volunteer on boarding doc - https://github.com/saayam-for-all/docs/wiki/New-Volunteer-Onboarding**
 
-You can connect with Rao Bhethanabotla (Founder/President/CEO/CTO) on Linkedin: https://www.linkedin.com/in/raobhethanabotla
+**You can connect with Rao Bhethanabotla (Founder/President/CEO/CTO) on Linkedin: https://www.linkedin.com/in/raobhethanabotla**
 "
 
 ### Once a user shares their WhatsApp phone number and Github Id
@@ -31,11 +31,11 @@ You need to show following message on WhatsApp to make sure that this person use
 We add this volunteer to following groups: Saayam (a temporary group until we have our apps are released where we post help requests), Saayam-Software (if this user wants to participate in software activity) or other relevant groups. We also add them OPT group if this is a student or a job seeker, frontend and backend groups so that we can use these groups for effective communications. Later on, this user can request to join in any of our other groups based on his/her interest.
 
 "
-This is <Your Name> from Saayam For All. I will add you to a few groups of our Saayam Community. Feel free to check out our other groups and request to join. 
+**This is <Your Name> from Saayam For All. I will add you to a few groups of our Saayam Community. Feel free to check out our other groups and request to join. **
 
-Introduce yourself to our team on our Software group (only in this group). Please mention 1. What you are studying or graduated from 2. From which school 3. from which city/state/timezone 4. Your hobbies/what you enjoy other than studies. 5. How to pronounce your name and explain the meaning of this name, if it has any meaning. In some cultures names mean a lot! This will help others to gel with you well.
+**Introduce yourself to our team on our Software group (only in this group). Please mention 1. What you are studying or graduated from 2. From which school 3. from which city/state/timezone 4. Your hobbies/what you enjoy other than studies. 5. How to pronounce your name and explain the meaning of this name, if it has any meaning. In some cultures names mean a lot! This will help others to gel with you well.**
 
-Please go through our New Volunteer Onboarding doc thoroughly - https://github.com/saayam-for-all/docs/wiki/New-Volunteer-Onboarding
+**Please go through our New Volunteer Onboarding doc thoroughly - https://github.com/saayam-for-all/docs/wiki/New-Volunteer-Onboarding**
 
 "
 
