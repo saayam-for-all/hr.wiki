@@ -32,7 +32,7 @@ We add this volunteer to following groups: Saayam (a temporary group until we ha
 
 "
 
-**This is "Your Name" from Saayam For All. I will add you to a few groups of our Saayam Community. Feel free to check out our other groups and request to join. **
+** This is "Your Name" from Saayam For All. I will add you to a few groups of our Saayam Community. Feel free to check out our other groups and request to join. **
 
 **Introduce yourself to our team on our Software group (only in this group). Please mention 1. What you are studying or graduated from 2. From which school 3. from which city/state/timezone 4. Your hobbies/what you enjoy other than studies. 5. How to pronounce your name and explain the meaning of this name, if it has any meaning. In some cultures names mean a lot! This will help others to gel with you well.**
 
