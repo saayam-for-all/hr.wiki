@@ -42,3 +42,6 @@ All volunteers and interns with offer letters need to file timesheets once a wee
 
 * Registering with Saayam For All - Users need to go to https://saayamforall.org/ site and fill a form whose link is right below our company logo on this page. When they submit this form, we get an entry in our Saayam Contacts Google Sheet. You need to assign a unique ID and tell this id to this volunteer.
 * We also need to share a password with this user.
+
+### Volunteer and Intern Offer Letters
+Contact our HR team on WhatsApp for these letters. 
