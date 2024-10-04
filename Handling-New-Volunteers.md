@@ -1,5 +1,19 @@
 This page summarizes on how we handle new volunteers to our Saayam Community.
 
+### Our Org Details:
+
+Rao K. Bhethanabotla
+(Founder/President/CEO/CTO) 
+408-390-1725 (cell)
+rao.bhethanabotla@saayamforall.org
+https://www.linkedin.com/in/raobhethanabotla
+
+
+Company:
+Saayam For All, a 501(c)(3) Non-Profit Organization  [SaayamForAll.org](https://saayamforall.org/)  EIN: 93-2798273
+3046 Rosato Ct., San Jose, California 95135. Email: [info@SaayamForAll.org](mailto:info@SaayamForAll.org)
+
+
 ## First contact with a volunteer:
 When a new person approaches us by showing interest about our Saayam Community, we need to respond back with the following information:
 
