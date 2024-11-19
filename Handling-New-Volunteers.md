@@ -13,6 +13,8 @@ Company:
 Saayam For All, a 501(c)(3) Non-Profit Organization  [SaayamForAll.org](https://saayamforall.org/)  EIN: 93-2798273
 3046 Rosato Ct., San Jose, California 95135. Email: [info@SaayamForAll.org](mailto:info@SaayamForAll.org)
 
+The D-U-N-S Number for SAAYAM FOR ALL is 100683396
+
 
 ## First contact with a volunteer:
 When a new person approaches us by showing interest about our Saayam Community, we need to respond back with the following information:
