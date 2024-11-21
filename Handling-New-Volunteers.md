@@ -4,7 +4,6 @@ This page summarizes on how we handle new volunteers to our Saayam Community.
 
 Rao K. Bhethanabotla
 (Founder/President/CEO/CTO) 
-408-390-1725 (cell)
 rao.bhethanabotla@saayamforall.org
 https://www.linkedin.com/in/raobhethanabotla
 
