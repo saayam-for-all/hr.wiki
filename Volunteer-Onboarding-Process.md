@@ -15,7 +15,9 @@ Sign and return the NDA to maintain confidentiality and comply with organization
 Share your resume and/or LinkedIn profile link to help us document your professional background.
 
 **Educational Information (for OPT Students):**
-If you’re an OPT student, please provide your college details for compliance purposes.
+Provide your college details to comply with relevant regulations.
+Share at least one point of contact from your college, such as a professor or college administrator, along with their phone number and a relevant URL (e.g., college directory or faculty page).
+Once approval is obtained from your college, share the confirmation with us to proceed.
 
 **Joining the Saayam Community:**
 You will be added to our Saayam Community groups to collaborate and stay connected.
