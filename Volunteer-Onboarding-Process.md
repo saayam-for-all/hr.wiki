@@ -16,7 +16,9 @@ Share your resume and/or LinkedIn profile link to help us document your professi
 
 **Educational Information (for OPT Students):**
 Provide your college details to comply with relevant regulations.
+
 Share at least one point of contact from your college, such as a professor or college administrator, along with their phone number and a relevant URL (e.g., college directory or faculty page).
+
 Once approval is obtained from your college, share the confirmation with us to proceed.
 
 **Joining the Saayam Community:**
