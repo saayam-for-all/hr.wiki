@@ -5,8 +5,8 @@ We are excited to welcome new volunteers to the Saayam For All community! To ens
 **Identity Verification:**
 Submit a valid photo ID (Driver’s License or Passport copy).
 
-**Social Security Number (SSN):**
-Provide your Social Security Number (SSN) for documentation and compliance purposes.
+**National Identification (as applicable):**
+Provide your Social Security Number (SSN) for U.S.-based members or an equivalent identification document (e.g., Social Insurance Number in Canada, Aadhaar in India) as required by your country’s regulations.
 
 **Non-Disclosure Agreement (NDA):**
 Sign and return the NDA to maintain confidentiality and comply with organizational standards.
