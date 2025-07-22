@@ -5,7 +5,7 @@ Basically we have two major types of roles in our organization - Programming/Tec
 ## Non Programming/Non Technical Roles
 ### Business Analysts
  * BAs are responsible to get a specific feature implemented and released. This feature could be a very big one e.g. implementing a market place in our applications or it could be a very simple one e.g. how to support location based help category in Create Help Request page.
- * BAs work with many stakeholders, specifically leads and managers BUT NOT with individual contributors to get this feature implemented end to end. They work with Product Managers to get the requirements docs finalized, they work with UX leads and UI leads to finalize the detailed UI required for this feature, they work with the backend leads to get the required backend support i.e. at micro services level and also at the database level. Finally they work with the DevSecOps teams to get this feature deployed in various environments and finally release this feature in the production environment.
+ * BAs work with many stakeholders, specifically leads and managers BUT NOT with individual contributors to get this feature implemented end to end. They work with Product Managers to get the requirements docs finalized, they work with UX leads and UI leads to finalize the detailed UI required for this feature, they work with the backend leads to get the required backend support i.e. at micro services level and also at the database level. BAs work with project managers also to make sure that these tasks are getting implemented properly. Finally they work with the DevSecOps teams to get this feature deployed in various environments and finally release this feature in the production environment.
  * BAs act as release managers in our org. They are responsible to come up with a detailed CPM/PERT type of diagram that lists all the necessary steps/tasks needed to complete this feature. They come up with an approximate time lines for each of those tasks. Finally come up with a tentative date to release this feature. 
  * Whenever this particular feature is reviewed, they need to provide the latest status of this implementation i.e. how many of the tasks have been completed and how many tasks are still remaining and how this would affect the release date.
  * BAs work as a liaison between the executives and the rest of the leads/managers.
@@ -18,6 +18,13 @@ Basically we have two major types of roles in our organization - Programming/Tec
  * PMs work with UX leads and UI leads to finalize the UI needed to support this feature.
  * Once a feature is released, they continuously monitor how end users are using this feature and work on any further modifications/enhancements to this feature.
  * BAs, Product Managers, Finance and Marketing teams need to talk to the external organizations, for profit and non profit, to make them as our collaborators and try to get donations for our organizations.
+
+### Project Managers
+ * Project Managers are instrumental in getting things implemented.
+ * Project managers with many programming projects and also non programming projects to make sure all the tasks in those respective groups are getting addressed properly on time and with the great quality. 
+ * Project managers work with individuals and also leads/managers. 
+ * Project managers use GitHub's Project feature to track all the projects in Kanban methodology. 
+ * Project managers make sure that all the issues added to the Issues tab in the GitHub are up to date and they are triaged properly.
 
 ### Finance
  * Finance team is responsible for everything that is related to money. 
