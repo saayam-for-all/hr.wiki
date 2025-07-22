@@ -8,3 +8,11 @@ Basically we have two major types of roles in our organization - Programming/Tec
  * BAs work with many stakeholders, specifically leads and managers BUT NOT with individual contributors to get this feature implemented end to end. They work with Product Managers to get the requirements docs finalized, they work with UX leads and UI leads to finalize the detailed UI required for this feature, they work with the backend leads to get the required backend support i.e. at micro services level and also at the database level. Finally they work with the DevSecOps teams to get this feature deployed in various environments and finally release this feature in the production environment.
  * BAs act as release managers in our org. They are responsible to come up with a detailed CPM/PERT type of diagram that lists all the necessary steps/tasks needed to complete this feature. They come up with an approximate time lines for each of those tasks. Finally come up with a tentative date to release this feature. 
  * Whenever this particular feature is reviewed, they need to provide the latest status of this implementation i.e. how many of the tasks have been completed and how many tasks are still remaining and how this would affect the release date.
+ * BAs work as a liaison between the executives and the rest of the leads/managers.
+
+### Product Managers
+ * PMs own a feature or a functionality that is visible to the end users. 
+ * When a Business Analyst asks them to work on a specific feature, they need to step into end user's shoes and come up with a requirements document. 
+ * PMs come up with a user story or use case to list of the exact steps needed and identify the additional information needed to collect from the end users.
+ * PMs work with UX leads and UI leads to finalize the UI needed to support this feature.
+ * Once a feature is released, they continuously monitor how end users are using this feature and work on any further modifications/enhancements to this feature.
