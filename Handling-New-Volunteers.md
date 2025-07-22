@@ -56,10 +56,9 @@ We add this volunteer to following groups: Saayam (a temporary group until we ha
 "
 
 ## Timesheet Management
-All volunteers and interns with offer letters need to file timesheets once a week for the past week. Typically they need to file by the end of Mon. If a volunteer plans to work for 21 hours per week, the sum of the hours the clocked in the last week should match to the 21 hours. To enter this timesheet from the "TS" link from the top menu bar, you need a Saayam ID and password.
+All volunteers and interns with offer letters need to file timesheets once a week for the past week. Typically they need to file by the end of Tue. If a volunteer plans to work for 21 hours per week, the sum of the hours the clocked in the last week should match to the 21 hours.
 
-* Registering with Saayam For All - Users need to go to https://saayamforall.org/ site and fill a form whose link is right below our company logo on this page. When they submit this form, we get an entry in our Saayam Contacts Google Sheet. You need to assign a unique ID and tell this id to this volunteer.
-* We also need to share a password with this user.
+* A new timesheet Google Form link will be shared in the organization group every Monday. You’ll need to fill in your full name, number of hours worked, role, GitHub issue link, and a brief description. A final reminder will be sent on Tuesday, and the form will close on Wednesday at 12:00 AM EST.
 
 ### Volunteer and Intern Offer Letters
 Contact our HR team on WhatsApp for these letters. 
