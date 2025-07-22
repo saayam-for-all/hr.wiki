@@ -9,6 +9,7 @@ Basically we have two major types of roles in our organization - Programming/Tec
  * BAs act as release managers in our org. They are responsible to come up with a detailed CPM/PERT type of diagram that lists all the necessary steps/tasks needed to complete this feature. They come up with an approximate time lines for each of those tasks. Finally come up with a tentative date to release this feature. 
  * Whenever this particular feature is reviewed, they need to provide the latest status of this implementation i.e. how many of the tasks have been completed and how many tasks are still remaining and how this would affect the release date.
  * BAs work as a liaison between the executives and the rest of the leads/managers.
+ * BAs, Product Managers, Finance and Marketing teams need to talk to the external organizations, for profit and non profit, to make them as our collaborators and try to get donations for our organizations.
 
 ### Product Managers
  * PMs own a feature or a functionality that is visible to the end users. 
@@ -16,3 +17,14 @@ Basically we have two major types of roles in our organization - Programming/Tec
  * PMs come up with a user story or use case to list of the exact steps needed and identify the additional information needed to collect from the end users.
  * PMs work with UX leads and UI leads to finalize the UI needed to support this feature.
  * Once a feature is released, they continuously monitor how end users are using this feature and work on any further modifications/enhancements to this feature.
+ * BAs, Product Managers, Finance and Marketing teams need to talk to the external organizations, for profit and non profit, to make them as our collaborators and try to get donations for our organizations.
+
+### Finance
+ * Finance team is responsible for everything that is related to money. 
+ * This team works in collaboration with business analysts and product managers to help them understand the financial implications of implementing a specific feature for our organization. 
+ * This team is also responsible about the revenue model of our organization. How we are getting our revenues and how we are spending this money, collecting donations and sending donation receipts etc.
+ * BAs, Product Managers, Finance and Marketing teams need to talk to the external organizations, for profit and non profit, to make them as our collaborators and try to get donations for our organizations.
+
+### Marketing
+ * Marketing team is responsible for creating a buzz about our applications on social media.
+ * BAs, Product Managers, Finance and Marketing teams need to talk to the external organizations, for profit and non profit, to make them as our collaborators and try to get donations for our organizations.
