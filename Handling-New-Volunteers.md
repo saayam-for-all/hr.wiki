@@ -39,7 +39,7 @@ When a new person approaches us by showing interest about our Saayam Community, 
 
 ## Once a user shares their WhatsApp phone number and Github Id:
 
-First we will add them to our Saayam Community. Only Saayam For All admins (Rao, Rajeshwary etc) can add them into our WhatsApp groups. 
+First we will add them to our Saayam Community. Only Saayam For All admins can add them into our WhatsApp groups. 
 
 You need to show following message on WhatsApp to make sure that this person uses WhatsApp.
 
