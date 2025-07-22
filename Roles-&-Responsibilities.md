@@ -4,4 +4,4 @@ Basically we have two major types of roles in our organization - Programming/Tec
 
 ### Non Programming/Non Technical Roles
 * Business Analysts
-* * These are responsible to get a specific feature implemented and released. 
+ * These are responsible to get a specific feature implemented and released. 
