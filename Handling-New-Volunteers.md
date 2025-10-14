@@ -6,11 +6,16 @@ Rao K. Bhethanabotla
 (Founder/President/CEO/CTO) 
 rao.bhethanabotla@saayamforall.org
 https://www.linkedin.com/in/raobhethanabotla
+Phone: Contact our HR to get my phone number.
 
 
 Company:
-Saayam For All, a 501(c)(3) Non-Profit Organization  [SaayamForAll.org](https://saayamforall.org/)  EIN: 93-2798273
-3046 Rosato Ct., San Jose, California 95135. Email: [info@SaayamForAll.org](mailto:info@SaayamForAll.org)
+Saayam For All, a 501(c)(3) Non-Profit Organization  [SaayamForAll.org](https://saayamforall.org/)  
+EIN: 93-2798273
+Address: 3046 Rosato Ct., San Jose, California 95135. 
+Email: [info@SaayamForAll.org](mailto:info@SaayamForAll.org)
+Contact: https://saayamforall.org/contact
+Phone Number: Contact our HR team to get our phone number.
 
 The D-U-N-S Number for SAAYAM FOR ALL is 100683396
 
