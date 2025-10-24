@@ -3,7 +3,7 @@ This page identifies various roles and their responsibilities in our Saayam For 
 Basically we have two major types of roles in our organization - Programming/Technical and Non-programming/Non-technical. This is totally a personal choice of the individual to do some serious programming in any of their preferred languages e.g. Java, Python, Javascript etc. or to pick up some non programming roles like business analysts, product managers, project managers, finance, marketing etc.
 
 ## Non Programming/Non Technical Roles
-### Business Analysts/Technical Program Manager/Program Manager/Release Manager
+### Business Analyst/Technical Program Manager/Program Manager/Release Manager
  * BAs are responsible to get a specific feature implemented and released. This feature could be a very big one e.g. implementing a market place in our applications or it could be a very simple one e.g. how to support location based help category in Create Help Request page.
  * BAs work with many stakeholders, specifically leads and managers BUT NOT with individual contributors to get this feature implemented end to end. They work with Product Managers to get the requirements docs finalized, they work with UX leads and UI leads to finalize the detailed UI required for this feature, they work with the backend leads to get the required backend support i.e. at micro services level and also at the database level. BAs work with project managers also to make sure that these tasks are getting implemented properly. Finally they work with the DevSecOps teams to get this feature deployed in various environments and finally release this feature in the production environment.
  * BAs act as release managers in our org. They are responsible to come up with a detailed CPM/PERT type of diagram that lists all the necessary steps/tasks needed to complete this feature. They come up with an approximate time lines for each of those tasks. Finally come up with a tentative date to release this feature. 
@@ -11,7 +11,7 @@ Basically we have two major types of roles in our organization - Programming/Tec
  * BAs work as a liaison between the executives and the rest of the leads/managers.
  * BAs, Product Managers, Finance and Marketing teams need to talk to the external organizations, for profit and non profit, to make them as our collaborators and try to get donations for our organizations.
 
-### Product Managers
+### Product Manager
  * PMs own a feature or a functionality that is visible to the end users. 
  * When a Business Analyst asks them to work on a specific feature, they need to step into end user's shoes and come up with a requirements document. 
  * PMs come up with a user story or use case to list of the exact steps needed and identify the additional information needed to collect from the end users.
@@ -19,7 +19,7 @@ Basically we have two major types of roles in our organization - Programming/Tec
  * Once a feature is released, they continuously monitor how end users are using this feature and work on any further modifications/enhancements to this feature.
  * BAs, Product Managers, Finance and Marketing teams need to talk to the external organizations, for profit and non profit, to make them as our collaborators and try to get donations for our organizations.
 
-### Project Managers
+### Project Manager
  * Project Managers are instrumental in getting things implemented.
  * Project managers with many programming projects and also non programming projects to make sure all the tasks in those respective groups are getting addressed properly on time and with the great quality. 
  * Project managers work with individuals and also leads/managers. 
