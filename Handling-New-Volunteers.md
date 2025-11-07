@@ -4,7 +4,7 @@ This page summarizes on how we handle new volunteers to our Saayam Community.
 
 * Rao K. Bhethanabotla
 (Founder/President/CEO/CTO) 
-* Email: rao.bhethanabotla@saayamforall.org
+* Email: Contact HR team for the email information
 * URL: https://www.linkedin.com/in/raobhethanabotla
 * Phone: Contact our HR to get my phone number.
 
