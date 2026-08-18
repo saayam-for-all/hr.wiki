@@ -3,6 +3,13 @@ This page identifies various roles and their responsibilities in our Saayam For 
 Basically we have two major types of roles in our organization - Programming/Technical and Non-programming/Non-technical. This is totally a personal choice of the individual to do some serious programming in any of their preferred languages e.g. Java, Python, Javascript etc. or to pick up some non programming roles like business analysts, product managers, project managers, finance, marketing etc.
 
 ## Non Programming/Non Technical Roles
+
+### HR Team
+* This team is responsible for onboarding new members to our organization by contacting them via email or WhatsApp, adding them to one or more teams/WhatsApp groups & Slack channels based on their interest and handing them over to the leads/managers & project managers of those teams.
+* This team is also responsible for issuing offer letters, experience letters etc ONLY to the members who have contributed to our organization and also recommended by their team leads & project managers.
+* HR team handles any disputes among our members and also takes care of other logistics.
+* Note that the experience from HR team may NOT be relevant for many of us on our resumes but this is like a domestic chore that all of us need to share to help ourselves.
+ 
 ### Business Analyst/Technical Program Manager/Program Manager/Release Manager
  * BAs are responsible to get a specific feature implemented and released. This feature could be a very big one e.g. implementing a market place in our applications or it could be a very simple one e.g. how to support location based help category in Create Help Request page.
  * BAs work with many stakeholders, specifically leads and managers BUT NOT with individual contributors to get this feature implemented end to end. They work with Product Managers to get the requirements docs finalized, they work with UX leads and UI leads to finalize the detailed UI required for this feature, they work with the backend leads to get the required backend support i.e. at micro services level and also at the database level. BAs work with project managers also to make sure that these tasks are getting implemented properly. Finally they work with the DevSecOps teams to get this feature deployed in various environments and finally release this feature in the production environment.
