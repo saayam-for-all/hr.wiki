@@ -2,6 +2,91 @@ This page identifies various roles and their responsibilities in our Saayam For 
 
 Basically we have two major types of roles in our organization - Programming/Technical and Non-programming/Non-technical. This is totally a personal choice of the individual to do some serious programming in any of their preferred languages e.g. Java, Python, Javascript etc. or to pick up some non programming roles like business analysts, product managers, project managers, finance, marketing etc.
 
+## Programming/Technical Roles
+
+Technical teams are responsible for designing, developing, testing, deploying, securing, and maintaining the Saayam For All platform. Members can contribute to multiple teams based on their skills, interests, and organizational needs. Teams collaborate with Product Managers, Business Analysts, Project Managers, and other technical teams to deliver features and improvements.
+
+### Full Stack Developer
+
+* Full Stack Developers are responsible for developing and maintaining features across the frontend and backend of Saayam's applications.  
+* They can contribute to one or more of the following teams, depending on their technical expertise and interests. They are not expected to work in every team.  
+* They collaborate with other developers, designers, and testers to ensure that features are functional, reliable, maintainable, and meet user requirements.
+
+#### Frontend
+
+* **Web Application**  
+  * Develop and maintain the user-facing web application using technologies such as React, JavaScript, and related frameworks.  
+  * Implement new features, integrate backend APIs, fix bugs, and ensure that the application is responsive, accessible, and compatible with different browsers across different devices.  
+* **Mobile Application**  
+  * Develop and maintain mobile applications for Android and iOS using technologies such as React Native.  
+  * Implement mobile-specific features, integrate backend services, and ensure a consistent user experience across supported devices.  
+* **User Experience (UX)**  
+  * Design intuitive and accessible user interfaces for Saayam's web and mobile applications.  
+  * Create wireframes, prototypes, and user flows, and collaborate with developers and Product Managers to translate user requirements into effective designs.  
+  * Identify opportunities to improve usability, accessibility, and the overall user experience.
+
+#### Backend
+
+Backend developers are responsible for implementing the business logic, APIs, and services that support Saayam's applications. They work with frontend, database, and infrastructure teams to ensure reliable and secure integration between system components.
+
+* **Python**  
+  * **Communications**  
+    * Develop and maintain services that enable communication between beneficiaries, volunteers, administrators, and other platform users.  
+    * Support communication features such as email, notifications, messaging, and audio/video communication, as required by the platform.  
+  * **Geospatial**  
+    * Develop location-based services and geospatial functionality to support help requests and volunteer coordination.  
+    * Implement features such as location search, distance calculations, and proximity-based matching to help connect beneficiaries with appropriate volunteers.  
+  * **Data Engineering/Analytics**  
+    * Develop and maintain Python-based data pipelines, services, and integrations that support Saayam's operational and analytical needs.  
+    * Work on data ingestion, processing, transformation, and analysis in collaboration with other team members.  
+    * Contribute to backend functionality and APIs that enable data-driven features and insights across the platform.  
+  * **Generative AI/ML**  
+    * Develop and integrate AI/ML capabilities to improve the functionality and effectiveness of Saayam's applications.  
+    * Explore and implement solutions involving machine learning models, large language models, and other AI technologies for use cases such as intelligent assistance, information retrieval, and automation.  
+    * Evaluate model performance, reliability, and suitability before integrating AI-driven features into the platform.  
+* **Java**  
+  * **Volunteer Microservice**  
+    * Develop and maintain backend services responsible for managing volunteer/user-related functionality, including volunteer profiles, registration, and other related operations.  
+    * Implement APIs and business logic that support volunteer/user management and coordination with other platform services.  
+  * **Request Microservice**  
+    * Develop and maintain backend services responsible for managing help requests submitted by beneficiaries.  
+    * Implement functionality for creating, updating, tracking, and managing requests, including integration with other microservices involved in the help-request lifecycle.
+
+### Data Engineer
+
+* Data Engineers contribute to the Data Engineering/Analytics team by designing, developing, and maintaining data pipelines and infrastructure.  
+* They work on data ingestion, cleaning, transformation, storage, and processing to ensure data is accurate, reliable, and accessible.  
+* They collaborate with Backend Developers, Data Analysts, and AI/ML teams to support reporting, analytics, and machine learning applications.
+
+### DevSecOps Engineer
+
+* The DevSecOps team is responsible for managing the infrastructure, deployment processes, and operational reliability of Saayam's applications.  
+* They develop and maintain CI/CD pipelines, automate infrastructure provisioning, and manage cloud resources and application environments.  
+* They integrate security best practices into the software development and deployment lifecycle, including access management, vulnerability scanning, and secure configuration.  
+* They collaborate with development and security teams to monitor application health, troubleshoot deployment issues, and improve system reliability and scalability.
+
+### Software Development Engineer in Test (SDET)
+
+* SDETs are responsible for ensuring the quality and reliability of Saayam's applications through automated and manual testing.  
+* They design, develop, and maintain test frameworks and automated test cases covering frontend applications, backend APIs, and system integrations.  
+* They perform functional, integration, regression, and other relevant testing to identify defects and prevent regressions.  
+* They are NOT responsible for unit testing. Individual developers create and maintain unit test cases while developing features.  
+* They collaborate with developers and DevSecOps teams to integrate automated tests into CI/CD pipelines and improve the overall quality of software releases.
+
+### Security Engineer
+
+* The Security team is responsible for identifying, assessing, and mitigating security risks across Saayam's applications, infrastructure, and data.  
+* They review application designs, source code, configurations, and access controls to identify potential vulnerabilities and recommend improvements.  
+* They work with developers and DevSecOps teams to implement security best practices, including secure authentication, authorization, data protection, and vulnerability management.  
+* They help establish security policies, monitor potential threats, and coordinate the investigation and remediation of security incidents.
+
+### Database Engineer
+
+* The Database team is responsible for designing, implementing, and maintaining the databases that support Saayam's applications.  
+* They develop and maintain database schemas, tables, relationships, queries, and other database objects in collaboration with backend developers.  
+* They focus on data integrity, query performance, availability, backup and recovery, and appropriate database access controls.  
+* They coordinate with Data Engineering, Backend, and DevSecOps teams to ensure reliable data storage and efficient integration with application services.
+
 ## Non Programming/Non Technical Roles
 
 ### HR Team
